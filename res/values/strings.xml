@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_desc">复用小米原生高通 DSP 低功耗语音唤醒：待机零录音、零联网、零额外耗电；仅在硬件 DSP 唤醒时瞬间拉起 Gemini Live 全能流光悬浮语音助手（支持控米家/开App/拨号/按需看屏）或 ChatGPT 悬浮球，并守护重启后电源键默认助理。</string>
+
+    <style name="LiveOverlayTheme" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>
