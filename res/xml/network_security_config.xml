@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Tailscale (100.64.0.0/10 WireGuard encrypted) and home LAN Home Assistant HTTP access.
+         Gemini Live API strictly connects over WSS TLS (generativelanguage.googleapis.com). -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
