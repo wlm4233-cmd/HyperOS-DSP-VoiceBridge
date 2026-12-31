@@ -1,0 +1,17 @@
+# Signing keys (NEVER commit your personal keystore!)
+*.keystore
+*.jks
+*.p12
+
+# Build artifacts
+build/
+*.apk
+*.idsig
+*.dex
+*.class
+
+# Local secrets & logs
+local.properties
+*.log
+.DS_Store
+Thumbs.db
